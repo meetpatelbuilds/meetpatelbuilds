@@ -1,16 +1,27 @@
-## Hi there 👋
+Hi there 👋
 
-<!--
-**meetpatelbuilds/meetpatelbuilds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Meet Patel**, a Computer Science student passionate about software development, web applications, and building practical solutions.
 
-Here are some ideas to get you started:
+- 🔭 I’m currently working on projects in **web development and software engineering**
+- 🌱 I’m currently learning **Flask, Java, SQL, and Machine Learning**
+- 💬 Ask me about **Python, Java, web development, and database projects**
+- ⚡ I enjoy building projects that solve real-world problems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects:
+
+## Smart Gadget Store
+An e-commerce platform for browsing and purchasing smart gadgets with product listings and order management.  
+🔗 [View Project](https://github.com/meetpatelbuilds/Smart-Gadget-Store)
+
+### EduFinance Guide
+A web application designed to help students understand financial concepts and manage educational expenses.  
+🔗 [View Project](https://github.com/meetpatelbuilds/Edu-finance)
+
+## Tech Stack
+- Python
+- Java
+- SQL
+- HTML
+- CSS
+- JavaScript
+- Flask
